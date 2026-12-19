@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Pavita | Restó y Cafetería de Campo</title>
+  <meta name="description" content="La Pavita, restó y cafetería de campo en Zárate. Pastas caseras, carnes, pastelería artesanal, café de especialidad y parque al aire libre." />
+
+  <!-- Tipografías de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="nav-logo" aria-label="Inicio La Pavita">
+        <img src="assets/logo-blanco.png" alt="Logo La Pavita" />
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#lugar">El Lugar</a>
+        <a href="#menu">La Carta</a>
+        <a href="#galeria">Galería</a>
+        <a href="#info">Horarios y Ubicación</a>
+        <a href="https://wa.me/5493487520808?text=Hola%20La%20Pavita!%20Quisiera%20reservar%20una%20mesa." target="_blank" rel="noopener" class="btn-nav">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA (HERO) -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">Escalada, Zárate · Buenos Aires</span>
+      <h1>Restó y cafetería<br />de campo</h1>
+      <p>Comida casera, pastelería artesanal y café de especialidad rodeados de verde y tranquilidad.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Ver la Carta</a>
+        <a href="https://wa.me/5493487520808?text=Hola%20La%20Pavita!%20Quisiera%20reservar%20una%20mesa." target="_blank" rel="noopener" class="btn btn-outline">Reservar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL LUGAR Y SERVICIOS -->
+  <section class="section" id="lugar">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag">Bienvenidos</span>
+          <h2>Un respiro de campo a minutos de la ciudad</h2>
+          <p>
+            En <strong>La Pavita</strong> te esperamos para disfrutar sin apuro: desde almuerzos abundantes con pastas caseras y carnes braseadas hasta tardes de café y tortas artesanales bajo el sol.
+          </p>
+          <p>
+            Contamos con amplio parque al aire libre y salón cubierto climatizado. <strong>Si llueve, abrimos con normalidad.</strong>
+          </p>
+
+          <div class="services-grid">
+            <div class="service-pill">🐾 Pet-friendly</div>
+            <div class="service-pill">🌿 Parque al aire libre</div>
+            <div class="service-pill">🏠 Salón cubierto</div>
+            <div class="service-pill">📶 Wi-Fi gratis</div>
+            <div class="service-pill">🚻 Baños</div>
+            <div class="service-pill">🌧️ Abrimos con lluvia</div>
+          </div>
+        </div>
+
+        <div class="about-images">
+          <img src="assets/img/patio.webp" alt="Parque y mesas al aire libre en La Pavita" class="img-main" loading="lazy" />
+          <img src="assets/img/salon.webp" alt="Salón interior de La Pavita" class="img-secondary" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LA CARTA (CARGADA DESDE data/menu.json) -->
+  <section class="section section-alt" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sabores de la casa</span>
+        <h2>Nuestra Carta</h2>
+        <p>Elaboración casera todos los fines de semana. Elegí una sección para explorar.</p>
+      </div>
+
+      <!-- Pestañas del menú -->
+      <div class="menu-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="resto" role="tab" aria-selected="true">Restó</button>
+        <button class="tab-btn" data-tab="cafeteria" role="tab" aria-selected="false">Cafetería y Pastelería</button>
+        <button class="tab-btn" data-tab="bebidas" role="tab" aria-selected="false">Bebidas y Tragos</button>
+      </div>
+
+      <!-- Contenedor dinámico -->
+      <div id="menu-container" class="menu-content">
+        <p class="loading-msg">Cargando carta...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE PLATOS -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">De nuestra cocina</span>
+        <h2>Un poco de lo que te espera</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="assets/img/raviolones.webp" alt="Raviolones caseros bicolores" loading="lazy" />
+          <figcaption>Raviolones caseros</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/sorrentinos.webp" alt="Sorrentinos con salsa" loading="lazy" />
+          <figcaption>Sorrentinos artesanales</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/entrana.webp" alt="Entraña al roquefort con papas fritas" loading="lazy" />
+          <figcaption>Entraña al roquefort</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/milanesa.webp" alt="Sándwich de milanesa completo" loading="lazy" />
+          <figcaption>Sándwich de milanesa</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/panini.webp" alt="Panini de jamón crudo y rúcula" loading="lazy" />
+          <figcaption>Panini de crudo</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/lemon-pie.webp" alt="Lemon Pie artesanal" loading="lazy" />
+          <figcaption>Lemon Pie</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/cheesecake.webp" alt="Cheesecake con frutos rojos" loading="lazy" />
+          <figcaption>Cheesecake</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/marquise.webp" alt="Torta Marquise con frutos rojos" loading="lazy" />
+          <figcaption>Torta Marquise</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/img/cold-brew.webp" alt="Cold Brew de frutilla" loading="lazy" />
+          <figcaption>Cold Brew de frutilla</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS, RESERVAS Y UBICACIÓN -->
+  <section class="section section-alt" id="info">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Planificá tu visita</span>
+        <h2>Horarios y Cómo Llegar</h2>
+      </div>
+
+      <div class="info-grid">
+        <!-- Horarios -->
+        <div class="info-card">
+          <h3>🕒 Horarios de Atención</h3>
+          <ul class="hours-list">
+            <li><span>Viernes</span><strong>16:00 a 19:00 hs</strong></li>
+            <li><span>Sábados (verano)</span><strong>12:00 a 00:00 hs</strong></li>
+            <li><span>Sábados (resto del año)</span><strong>12:00 a 20:00 hs</strong></li>
+            <li><span>Domingos (todo el año)</span><strong>12:00 a 20:00 hs</strong></li>
+          </ul>
+          <p class="info-note">🌧️ Los días de lluvia abrimos con normalidad en nuestro salón cubierto.</p>
+        </div>
+
+        <!-- Reservas y Pagos -->
+        <div class="info-card">
+          <h3>📅 Reservas y Pagos</h3>
+          <p>Podés <strong>reservar tu mesa por WhatsApp</strong> o acercarte directamente <strong>por orden de llegada</strong> (sujeto a disponibilidad).</p>
+          <div class="payment-box">
+            <strong>Medios de pago:</strong>
+            <span>Efectivo · Transferencia · Débito</span>
+          </div>
+          <a href="https://wa.me/5493487520808?text=Hola%20La%20Pavita!%20Quisiera%20reservar%20una%20mesa." target="_blank" rel="noopener" class="btn btn-primary btn-full">
+            Reservar por WhatsApp
+          </a>
+        </div>
+
+        <!-- Ubicación y Redes -->
+        <div class="info-card">
+          <h3>📍 Ubicación y Contacto</h3>
+          <p>Estamos en <strong>Escalada, Zárate</strong> (Provincia de Buenos Aires).</p>
+          <p class="contact-line"><strong>WhatsApp:</strong> <a href="https://wa.me/5493487520808" target="_blank" rel="noopener">+54 3487 52-0808</a></p>
+          <p class="contact-line"><strong>Instagram:</strong> <a href="https://www.instagram.com/lapavita.cafeteria/" target="_blank" rel="noopener">@lapavita.cafeteria</a></p>
+          <a href="https://maps.app.goo.gl/prhXUJwKRdziPavd9?g_st=ac" target="_blank" rel="noopener" class="btn btn-secondary btn-full">
+            Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <img src="assets/logo-blanco.png" alt="La Pavita" class="footer-logo" />
+      <p>Restó y cafetería de campo · Zárate, Buenos Aires</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/lapavita.cafeteria/" target="_blank" rel="noopener">Instagram</a>
+        <span>·</span>
+        <a href="https://wa.me/5493487520808" target="_blank" rel="noopener">WhatsApp</a>
+        <span>·</span>
+        <a href="https://maps.app.goo.gl/prhXUJwKRdziPavd9?g_st=ac" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> La Pavita. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/5493487520808?text=Hola%20La%20Pavita!%20Quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Escribir por WhatsApp">
+    💬 WhatsApp
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

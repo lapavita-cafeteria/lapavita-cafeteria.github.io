@@ -1,0 +1,162 @@
+{
+  "mostrarPrecios": false,
+  "resto": [
+    {
+      "categoria": "Para Empezar",
+      "items": [
+        { "nombre": "Empanada", "descripcion": "Carne o jamón y queso.", "precio": null },
+        { "nombre": "Torrejas de verdura", "descripcion": "", "precio": null },
+        { "nombre": "Picada", "descripcion": "Salame, queso, aceitunas verdes, jamón crudo y jamón cocido.", "precio": null },
+        { "nombre": "Tortilla de papas", "descripcion": "Papas, huevos, cebolla y ajo.", "precio": null },
+        { "nombre": "Tortilla Rellena", "descripcion": "Papas, huevos, cebolla y ajo con relleno de queso muzzarella y jamón cocido.", "precio": null },
+        { "nombre": "Papas Bravas", "descripcion": "Papas fritas con merkén ahumado.", "precio": null },
+        { "nombre": "Papas con cheddar", "descripcion": "Papas fritas con queso cheddar.", "precio": null },
+        { "nombre": "Provoleta a la Plancha", "descripcion": "Queso provolone con orégano y ají molido.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Milanesas",
+      "nota": "Las milanesas simples pueden ser de ternera o pollo.",
+      "items": [
+        { "nombre": "Milanesa de Pollo", "descripcion": "", "precio": null },
+        { "nombre": "Milanesa de Carne", "descripcion": "Simple o para compartir.", "precio": null },
+        { "nombre": "Milanesa Rellena", "descripcion": "Para compartir.", "precio": null },
+        { "nombre": "Milanesa con Muzzarella y Roquefort", "descripcion": "Simple o para compartir.", "precio": null },
+        { "nombre": "Milanesa con Cheddar, Queso y Panceta", "descripcion": "Simple o para compartir.", "precio": null },
+        { "nombre": "Milanesa Napolitana", "descripcion": "Con tomate, jamón y queso. Simple o para compartir.", "precio": null },
+        { "nombre": "Milanesa con Jamón, Queso y Huevos Fritos", "descripcion": "Simple o para compartir.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Platos Principales",
+      "items": [
+        { "nombre": "Osobuco con puré", "descripcion": "Braseado en verduras y vino tinto.", "precio": null },
+        { "nombre": "Costillitas de Cerdo a la Riojana", "descripcion": "Con papas fritas, huevos fritos, morrón y arvejas.", "precio": null },
+        { "nombre": "Bife de Chorizo (200 g)", "descripcion": "", "precio": null },
+        { "nombre": "Bife de Chorizo a Caballo", "descripcion": "Con papas fritas y huevos fritos.", "precio": null },
+        { "nombre": "Albóndigas con puré", "descripcion": "", "precio": null },
+        { "nombre": "Albóndigas La Pavita", "descripcion": "Con colchón de puré y manta de huevos fritos… ¡ni mi vieja se atrevió a tanto!", "precio": null },
+        { "nombre": "Pastel de papas", "descripcion": "¡Sí, hay! Carne picada vacuna, queso, cebolla y morrón.", "precio": null },
+        { "nombre": "Entraña al roquefort", "descripcion": "Con papas fritas.", "precio": null },
+        { "nombre": "Risotto de calabaza", "descripcion": "Arroz, cebolla, morrón y calabaza.", "precio": null },
+        { "nombre": "Lomo a la Crema", "descripcion": "Salsa de crema y verduritas acompañado de papas fritas.", "precio": null },
+        { "nombre": "Bondiola Braseada en Verduras", "descripcion": "Salsa de tomate y vino con papas rústicas.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Pastas y Salsas",
+      "items": [
+        { "nombre": "Tallarines", "descripcion": "", "precio": null },
+        { "nombre": "Sorrentinos", "descripcion": "Rellenos con jamón y queso.", "precio": null },
+        { "nombre": "Raviolones", "descripcion": "Rellenos de verduras.", "precio": null },
+        { "nombre": "Ravioles de Salmón", "descripcion": "", "precio": null },
+        { "nombre": "Canelones", "descripcion": "De verdura, queso y ricota.", "precio": null },
+        { "nombre": "Ñoquis de papas", "descripcion": "", "precio": null },
+        { "nombre": "Salsas a elección", "descripcion": "Fileto · Bolognesa · Crema, Jamón y Verdeo · Roquefort y Crema · Salsa Pavita (crema, queso, tomate, verdeo y ajo).", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Guarniciones y Sándwiches",
+      "items": [
+        { "nombre": "Sándwich de Milanesa", "descripcion": "Carne o pollo con jamón, queso, lechuga, tomate y huevos fritos.", "precio": null },
+        { "nombre": "Puré de papas o mixto", "descripcion": "", "precio": null },
+        { "nombre": "Puré de calabaza", "descripcion": "", "precio": null },
+        { "nombre": "Papas fritas", "descripcion": "", "precio": null },
+        { "nombre": "Ensalada mixta", "descripcion": "", "precio": null },
+        { "nombre": "Ensalada de tomates", "descripcion": "", "precio": null },
+        { "nombre": "Ensalada de zanahoria y huevo duro", "descripcion": "", "precio": null },
+        { "nombre": "Ensalada de rúcula y parmesano", "descripcion": "", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Postres",
+      "nota": "También podés consultar nuestra carta de tortas artesanales.",
+      "items": [
+        { "nombre": "Flan casero", "descripcion": "Adicional dulce de leche o crema.", "precio": null },
+        { "nombre": "Budín de pan", "descripcion": "Adicional dulce de leche o crema.", "precio": null }
+      ]
+    }
+  ],
+  "cafeteria": [
+    {
+      "categoria": "Cafetería Clásica",
+      "items": [
+        { "nombre": "Café / Cortado / Lágrima", "descripcion": "", "precio": null },
+        { "nombre": "Café Doble", "descripcion": "", "precio": null },
+        { "nombre": "Café con Leche", "descripcion": "", "precio": null },
+        { "nombre": "Capuchino", "descripcion": "", "precio": null },
+        { "nombre": "Submarino", "descripcion": "", "precio": null },
+        { "nombre": "Té", "descripcion": "", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Cafés Especiales (Fríos y Calientes)",
+      "items": [
+        { "nombre": "Cold Brew de Frutilla", "descripcion": "Café frío, sirope de frutilla y hielo.", "precio": null },
+        { "nombre": "Latte Helado Chocolate Blanco y Almendra", "descripcion": "", "precio": null },
+        { "nombre": "Café Helado de Chocolate Oscuro", "descripcion": "Sirope de chocolate oscuro, leche de almendras y crema.", "precio": null },
+        { "nombre": "Café Irlandés", "descripcion": "Whisky, azúcar morena y crema.", "precio": null },
+        { "nombre": "Café Irlandés y Crema de Menta", "descripcion": "", "precio": null },
+        { "nombre": "Café Italiano", "descripcion": "Café, limoncello y cáscara de limón.", "precio": null },
+        { "nombre": "Latte Tiramisú", "descripcion": "Leche, cacao, vainilla y azúcar moreno.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Tortas y Tartas",
+      "items": [
+        { "nombre": "Cheesecake", "descripcion": "", "precio": null },
+        { "nombre": "Lemon Pie", "descripcion": "", "precio": null },
+        { "nombre": "Torta Marquise", "descripcion": "", "precio": null },
+        { "nombre": "Brownie con Dulce de Leche", "descripcion": "", "precio": null },
+        { "nombre": "Torta de Chocolate", "descripcion": "", "precio": null },
+        { "nombre": "Red Velvet", "descripcion": "", "precio": null },
+        { "nombre": "Carrot Cake", "descripcion": "", "precio": null },
+        { "nombre": "Torta de Ricota", "descripcion": "", "precio": null },
+        { "nombre": "Torta Balcarce", "descripcion": "", "precio": null },
+        { "nombre": "Pavlova", "descripcion": "", "precio": null },
+        { "nombre": "Torta de Manzana", "descripcion": "", "precio": null },
+        { "nombre": "Torta de Coco", "descripcion": "", "precio": null },
+        { "nombre": "Torta de Nuez", "descripcion": "", "precio": null },
+        { "nombre": "Macarons (unidad)", "descripcion": "", "precio": null },
+        { "nombre": "Box de Tortas", "descripcion": "4 porciones a elección.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Sándwiches y Otros",
+      "items": [
+        { "nombre": "Panini de Crudo", "descripcion": "Jamón crudo, queso gouda, rúcula, tomate confitado y pan casero.", "precio": null },
+        { "nombre": "Panini de Salame", "descripcion": "Olio de albahaca, nuez y oliva, salame, rúcula, tomate confitado, queso y pan casero.", "precio": null },
+        { "nombre": "Panini Italiano de Prosciutto y Mozzarella", "descripcion": "Jamón en fetas, mozzarella, tomate y pasta de albahaca y nuez.", "precio": null },
+        { "nombre": "Veggie", "descripcion": "Queso crema, palta, rúcula, tomate y pan integral.", "precio": null },
+        { "nombre": "Croissant", "descripcion": "Jamón y queso.", "precio": null },
+        { "nombre": "Salame y Queso", "descripcion": "En pan casero.", "precio": null },
+        { "nombre": "Pan Blanco", "descripcion": "Jamón y queso.", "precio": null },
+        { "nombre": "Yogurt / Yogurt con Granola", "descripcion": "Yogurt, frutas frescas y granola.", "precio": null }
+      ]
+    }
+  ],
+  "bebidas": [
+    {
+      "categoria": "Sin Alcohol",
+      "items": [
+        { "nombre": "Agua mineral", "descripcion": "Con o sin gas.", "precio": null },
+        { "nombre": "Gaseosa", "descripcion": "Línea Coca-Cola.", "precio": null },
+        { "nombre": "Limonada", "descripcion": "Vaso o botella de 1 litro.", "precio": null },
+        { "nombre": "Exprimido de Naranja", "descripcion": "", "precio": null },
+        { "nombre": "Licuados", "descripcion": "Frutilla, durazno o banana.", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Cervezas, Tragos y Vinos",
+      "items": [
+        { "nombre": "Cerveza Brahma", "descripcion": "Lata 475 cc.", "precio": null },
+        { "nombre": "Fernet con Coca-Cola", "descripcion": "", "precio": null },
+        { "nombre": "Negroni", "descripcion": "Cinzano, gin y jugo de naranja.", "precio": null },
+        { "nombre": "Gin Tonic", "descripcion": "Agua tónica, gin y jugo de limón.", "precio": null },
+        { "nombre": "Garibaldi", "descripcion": "Campari y jugo de naranja.", "precio": null },
+        { "nombre": "Whisky", "descripcion": "", "precio": null },
+        { "nombre": "Vinos", "descripcion": "Copa o botella.", "precio": null }
+      ]
+    }
+  ]
+}
