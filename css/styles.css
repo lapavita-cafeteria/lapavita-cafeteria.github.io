@@ -285,22 +285,24 @@ h1, h2, h3 {
   font-weight: 500;
 }
 
-.about-images {
+/* Grilla de 4 imágenes */
+.about-images-4 {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
 }
 
-.about-images img {
+.about-images-4 img {
   width: 100%;
-  height: 320px;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
 }
 
-.about-images .img-secondary {
-  margin-top: 2rem;
+.about-images-4 img:hover {
+  transform: scale(1.03);
 }
 
 /* === LA CARTA === */
@@ -575,12 +577,52 @@ h1, h2, h3 {
     grid-template-columns: 1fr;
   }
 
-  .about-images img {
-    height: 220px;
-  }
-
-  .about-images .img-secondary {
-    margin-top: 0;
+.about-images-4 {
+    gap: 0.6rem;
   }
 }
 
+/* === EVENTOS === */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.event-card {
+  background: var(--surface);
+  padding: 1.8rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: transform 0.25s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-icon {
+  font-size: 2.2rem;
+  display: inline-block;
+  margin-bottom: 0.8rem;
+}
+
+.event-card h3 {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin-bottom: 0.6rem;
+}
+
+.event-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.events-cta {
+  text-align: center;
+  margin-top: 2.5rem;
+}
